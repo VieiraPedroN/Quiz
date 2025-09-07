@@ -1,0 +1,56 @@
+﻿@page "/Quest"
+@model Questionando.Pages.QuestModel
+@{
+}
+
+<div class="container mt-5">
+    <h1 class="text-center mb-4">Quiz - Qual seu herói favorito da DC?</h1>
+
+    <form id="quizDC">
+
+        <div class="mb-4">
+            <h4>1. Qual dessas qualidades você valoriza mais em um herói</h4>
+            <label><input type="radio" name="q1" value="Batman"> Inteligência e estratégia</label><br />
+            <label><input type="radio" name="q1" value="Superman"> Força e coragem</label><br />
+            <label><input type="radio" name="q1" value="Mulher Maravilha"> Justiça e compaixão</label><br />
+            <label><input type="radio" name="q1" value="Lanterna Verde"> Criatividade e determinação</label>
+        </div>
+
+        <div class="mb-4">
+            <h4>2. Qual ambiente você se sente mais confortável</h4>
+            <label><input type="radio" name="q2" value="Batman"> Cidade grande e sombria</label><br />
+            <label><input type="radio" name="q2" value="Superman"> Céu aberto e espaços amplos</label><br />
+            <label><input type="radio" name="q2" value="Mulher Maravilha"> Ilhas exóticas e natureza</label><br />
+            <label><input type="radio" name="q2" value="Lanterna Verde"> Universo infinito e desconhecido</label>
+        </div>
+
+        <div class="mb-4">
+            <h4>3. Como você enfrentaria uma ameaça poderosa?</h4>
+            <label><input type="radio" name="q3" value="Batman"> Planejando cada passo com cuidado</label><br />
+            <label><input type="radio" name="q3" value="Superman"> Confrontando-a de frente</label><br />
+            <label><input type="radio" name="q3" value="Mulher Maravilha"> Inspirando aliados e usando empatia</label><br />
+            <label><input type="radio" name="q3" value="Lanterna Verde"> Usando criatividade e imaginação ilimitada</label>
+        </div>
+
+        <div class="mb-4">
+            <h4>4. Qual poder você mais gostaria de ter?</h4>
+            <label><input type="radio" name="q4" value="Batman"> Habilidades físicas e mentais extraordinárias</label><br />
+            <label><input type="radio" name="q4" value="Superman"> Superforça e voo</label><br />
+            <label><input type="radio" name="q4" value="Mulher Maravilha"> Força divina e laço da verdade</label><br />
+            <label><input type="radio" name="q4" value="Lanterna Verde"> Anel de criação e controle da energia</label>
+        </div>
+
+        <div class="mb-4">
+            <h4>5. Qual é o seu estilo de liderança?</h4>
+            <label><input type="radio" name="q5" value="Batman"> Discreto, confiável e estratégico</label><br />
+            <label><input type="radio" name="q5" value="Superman"> Inspirador e protetor</label><br />
+            <label><input type="radio" name="q5" value="Mulher Maravilha"> Corajoso, empático e justo</label><br />
+            <label><input type="radio" name="q5" value="Lanterna Verde"> Criativo e visionário</label>
+        </div>
+
+        <div class="text-center">
+            <button type="submit" class="btn btn-primary">Enviar Respostas</button>
+        </div>
+    </form>
+    <div class="result" id="result"></div>
+</div>
